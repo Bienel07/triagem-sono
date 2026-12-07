@@ -7,7 +7,7 @@ O sistema tem quatro componentes. A interface nunca acessa o banco: toda leitura
 ```mermaid
 flowchart LR
     U[Usuário no navegador] --> S[Streamlit<br/>interface]
-    S -->|POST + X-API-Token| N[n8n<br/>13 webhooks e 1 agendado]
+    S -->|POST + X-API-Token| N[n8n<br/>14 webhooks e 1 agendado]
     N -->|SQL parametrizado| P[(PostgreSQL 15<br/>triagem_sono)]
     N -->|POST /avaliar-sono| A[API FastAPI<br/>escores]
     N -->|SMTP| E[E-mail ao coordenador]
