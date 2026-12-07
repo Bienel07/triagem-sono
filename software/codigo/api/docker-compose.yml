@@ -1,0 +1,14 @@
+services:
+  api:
+    build: .
+    container_name: clinical-rag-api
+    ports:
+      - "8000:8000"
+    restart: unless-stopped
+    networks:
+      - clinical-rag-net
+
+networks:
+  clinical-rag-net:
+    driver: bridge
+  
