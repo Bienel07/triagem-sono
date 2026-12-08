@@ -103,4 +103,4 @@ A política completa está em [`SECURITY.md`](SECURITY.md).
 
 ## Equipe
 
-Preencha aqui os nomes da equipe, a disciplina e o professor orientador.
+Jurpinho Juca Soares e João Bacar Baldé.
